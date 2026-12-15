@@ -1,6 +1,246 @@
 {
-  "updated": "2026-10-12",
+  "updated": "2026-12-15",
   "items": [
+    {
+      "id": "2026-12-10-finnish-bird-atlas-results",
+      "date": "2026-12-10",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/tiedote-20261210/",
+      "title": {
+        "en": "Finland's fourth bird atlas shows ranges shrinking for many species",
+        "fi": "Suomen 4. lintuatlas: monen lajin levinneisyys on supistunut",
+        "sv": "Finlands fjärde fågelatlas: många arters utbredning har krympt"
+      },
+      "summary": {
+        "en": "BirdLife Finland and the Finnish Museum of Natural History Luomus published results of the fourth Finnish bird atlas, made in 2022–2025. Tens of thousands of volunteers sent over 2.5 million observations from 3,859 squares of 10 × 10 km. More species lost range than gained it, for example the wood sandpiper and the Siberian jay, while the goldfinch and blackcap spread north and the great egret and firecrest now breed in Finland.",
+        "fi": "BirdLife Suomi ja Luonnontieteellinen keskusmuseo Luomus julkaisivat vuosina 2022–2025 tehdyn Suomen 4. lintuatlaksen tuloksia. Kymmenet tuhannet vapaaehtoiset ilmoittivat yli 2,5 miljoonaa havaintoa 3 859 atlasruudulta (10 × 10 km). Levinneisyysalue pieneni useammalla lajilla kuin kasvoi, esimerkiksi lirolla ja kuukkelilla, kun taas tikli ja mustapääkerttu leviävät pohjoiseen ja jalohaikara ja tulipäähippiäinen pesivät nyt Suomessa.",
+        "sv": "BirdLife Finland och Naturhistoriska centralmuseet Luomus publicerade resultat från Finlands fjärde fågelatlas, som gjordes 2022–2025. Tiotusentals frivilliga rapporterade över 2,5 miljoner observationer från 3 859 rutor på 10 × 10 km. Fler arter minskade än ökade sin utbredning, till exempel grönbena och lavskrika, medan steglits och svarthätta sprider sig norrut och ägretthäger och brandkronad kungsfågel nu häckar i Finland."
+      }
+    },
+    {
+      "id": "2026-12-10-autumn-2026-migration-summary",
+      "date": "2026-12-10",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/lintusyksy-2026/",
+      "title": {
+        "en": "Autumn 2026 in Finland: record great tit migration, few pipits",
+        "fi": "Lintusyksy 2026: talitiaisilla ennätysmuutto, kirvisiä vähän",
+        "sv": "Fågelhösten 2026 i Finland: rekordflyttning av talgoxar, få piplärkor"
+      },
+      "summary": {
+        "en": "BirdLife Finland summarised August–November 2026 in the Tiira database: over 560,000 observations of 314 species and more than 32 million birds in total. The great tit had a record autumn with a peak day of 20,798 birds, and the greylag goose and pink-footed goose reached record totals. The red-throated pipit hit a record low, and the long-tailed tit was at 23% of the average.",
+        "fi": "BirdLife Suomi kokosi Tiira-havaintojärjestelmän elo–marraskuun 2026 tiedot: yli 560 000 havaintoa 314 lajista ja yksilösumma yli 32 miljoonaa. Talitiaisella oli ennätyssyksy, ja huippupäivänä muutti 20 798 yksilöä. Merihanhen ja lyhytnokkahanhen summat olivat ennätyksellisiä. Lapinkirvisiä nähtiin ennätyksellisen vähän, ja pyrstötiaisia oli vain 23 % keskiarvosta.",
+        "sv": "BirdLife Finland sammanställde augusti–november 2026 i observationssystemet Tiira: över 560 000 observationer av 314 arter och mer än 32 miljoner fåglar sammanlagt. Talgoxen hade en rekordhöst med en toppdag på 20 798 fåglar, och grågås och spetsbergsgås nådde rekordsummor. Rödstrupig piplärka hade ett rekordlågt antal, och stjärtmesen låg på 23 % av genomsnittet."
+      }
+    },
+    {
+      "id": "2026-12-08-helsinki-testbed-pilot",
+      "date": "2026-12-08",
+      "source": "FEONA Oy",
+      "url": "https://testbed.hel.fi/en/edtech",
+      "title": {
+        "en": "BongaaBirds accepted for a pilot in Helsinki schools",
+        "fi": "BongaaBirds hyväksyttiin pilottiin Helsingin kouluihin",
+        "sv": "BongaaBirds godkänt för en pilot i Helsingfors skolor"
+      },
+      "summary": {
+        "en": "The City of Helsinki's EdTech Testbed has approved a BongaaBirds pilot in Helsinki schools. Pupils in environmental studies in grades 5–6 and in biology in grades 7–9 will build and use bird listening stations during the spring migration, March–May 2027. Teachers for the pilot are now being recruited.",
+        "fi": "Helsingin kaupungin EdTech Testbed on hyväksynyt BongaaBirds-pilotin Helsingin kouluihin. Oppilaat rakentavat ja käyttävät lintujen kuunteluasemia ympäristöopissa 5–6-luokilla ja biologiassa 7–9-luokilla lintujen kevätmuuton aikaan maalis–toukokuussa 2027. Pilottiin etsitään nyt opettajia.",
+        "sv": "Helsingfors stads EdTech Testbed har godkänt en BongaaBirds-pilot i Helsingfors skolor. Elever i omgivningslära i årskurs 5–6 och i biologi i årskurs 7–9 bygger och använder lyssningsstationer för fåglar under vårflyttningen, mars–maj 2027. Lärare till piloten söks nu."
+      }
+    },
+    {
+      "id": "2026-12-03-red-list-yellow-breasted-bunting",
+      "date": "2026-12-03",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/12/03/illegal-trade-of-birds-a-crucial-threat-to-species/",
+      "title": {
+        "en": "Red List 2026: yellow-breasted bunting improves, illegal trade still a major threat",
+        "fi": "Punainen lista 2026: kultasirkun tilanne parani, laiton kauppa yhä suuri uhka",
+        "sv": "Röda listan 2026: gyllensparven klassas lägre, illegal handel ett stort hot"
+      },
+      "summary": {
+        "en": "BirdLife International's 2026 Red List update names illegal wildlife trade as a major threat: at least 45% of bird species are used by people, mostly as pets or food. The yellow-breasted bunting, which also breeds in northern Europe, moves from Critically Endangered to Endangered after law enforcement, especially in China, helped local recovery. It had declined by an estimated 84–95% earlier this century.",
+        "fi": "BirdLife Internationalin punaisen listan päivitys 2026 nostaa laittoman luonnonvarakaupan suureksi uhaksi: vähintään 45 % lintulajeista on ihmisten hyödyntämiä, enimmäkseen lemmikkeinä tai ravintona. Myös Pohjois-Euroopassa pesivä kultasirkku siirtyy äärimmäisen uhanalaisesta erittäin uhanalaiseksi, kun valvonta erityisesti Kiinassa on auttanut paikallista toipumista. Kanta pieneni tällä vuosisadalla arviolta 84–95 %.",
+        "sv": "BirdLife Internationals uppdatering av Röda listan 2026 lyfter fram illegal handel med vilda djur som ett stort hot: minst 45 % av fågelarterna utnyttjas av människor, främst som sällskapsdjur eller mat. Gyllensparven, som också häckar i norra Europa, flyttas från akut hotad till starkt hotad efter att tillsyn, särskilt i Kina, bidragit till lokal återhämtning. Arten minskade med uppskattningsvis 84–95 % tidigare under detta sekel."
+      }
+    },
+    {
+      "id": "2026-11-27-great-bustards-slovakia",
+      "date": "2026-11-27",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/11/27/almost-extinct-great-bustards-back-in-slovakia/",
+      "title": {
+        "en": "Great bustards return to Slovakia in record numbers",
+        "fi": "Isotrapit palaavat Slovakiaan ennätysmäärin",
+        "sv": "Stortrappar återvänder till Slovakien i rekordantal"
+      },
+      "summary": {
+        "en": "A count finished in November 2026 found 638 great bustards in the Sysľovské polia protected area in western Slovakia, the highest number since 1973. The species did not breed in Slovakia between 2006 and 2015. Since 2017 SOS/BirdLife Slovakia has restored grassland with farmers, and the site now hosts more than three quarters of the birds from Austria, western Hungary and Slovakia in winter.",
+        "fi": "Marraskuussa 2026 päättyneessä laskennassa Länsi-Slovakian Sysľovské polian suojelualueelta löytyi 638 isotrappia, eniten sitten vuoden 1973. Laji ei pesinyt Slovakiassa vuosina 2006–2015. SOS/BirdLife Slovakia on vuodesta 2017 ennallistanut niittyjä yhdessä viljelijöiden kanssa, ja nyt alueella talvehtii yli kolme neljäsosaa Itävallan, Länsi-Unkarin ja Slovakian isotrapeista.",
+        "sv": "Vid en räkning som avslutades i november 2026 hittades 638 stortrappar i skyddsområdet Sysľovské polia i västra Slovakien, det högsta antalet sedan 1973. Arten häckade inte i Slovakien 2006–2015. Sedan 2017 har SOS/BirdLife Slovakia restaurerat gräsmarker tillsammans med lantbrukare, och nu övervintrar där mer än tre fjärdedelar av stortrapparna från Österrike, västra Ungern och Slovakien."
+      }
+    },
+    {
+      "id": "2026-11-26-ep-vote-environmental-assessments",
+      "date": "2026-11-26",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/11/26/press-release-webers-epp-continues-its-crusade-against-nature-with-the-far-rights-help/",
+      "title": {
+        "en": "European Parliament vote calls for revising the Birds and Habitats Directives in 2027",
+        "fi": "Euroopan parlamentin äänestys vaatii lintu- ja luontodirektiivien muuttamista vuonna 2027",
+        "sv": "Europaparlamentets omröstning kräver en revidering av fågel- och habitatdirektiven 2027"
+      },
+      "summary": {
+        "en": "On 25 November 2026 the European Parliament adopted, by 376 votes to 268, its position on a regulation to speed up environmental assessments. One amendment requires the Birds and Habitats Directives to be revised in 2027, and others loosen protection for nests and eggs. BirdLife and its coalition partners criticise the vote; talks with the member states come next.",
+        "fi": "Euroopan parlamentti hyväksyi 25.11.2026 äänin 376–268 kantansa asetukseen, jolla nopeutetaan ympäristöarviointeja. Yksi muutos edellyttää lintu- ja luontodirektiivien muuttamista vuonna 2027, ja muut heikentävät pesien ja munien suojelua. BirdLife ja sen kumppanit arvostelevat äänestystä. Seuraavaksi parlamentti neuvottelee jäsenmaiden kanssa.",
+        "sv": "Den 25 november 2026 antog Europaparlamentet med 376 röster mot 268 sin ståndpunkt om en förordning som ska påskynda miljöbedömningar. Ett ändringsförslag kräver att fågel- och habitatdirektiven revideras 2027, och andra försvagar skyddet för bon och ägg. BirdLife och dess partner kritiserar omröstningen. Härnäst förhandlar parlamentet med medlemsländerna."
+      }
+    },
+    {
+      "id": "2026-11-20-geese-linger-storm-petrel",
+      "date": "2026-11-20",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/lintutilanne-20261120/",
+      "title": {
+        "en": "Geese linger in a mild November and a storm petrel turns up inland in Finland",
+        "fi": "Hanhet viipyvät leudossa marraskuussa, ja myrskykeiju löytyi sisämaasta",
+        "sv": "Gässen dröjer sig kvar i en mild november och en stormsvala dyker upp i Finlands inland"
+      },
+      "summary": {
+        "en": "BirdLife Suomi's report of 20 November says November has been warmer than usual. More than 5,000 barnacle geese were still at Konnunsuo in Lappeenranta, over 5,000 goosanders were counted at Vesilahti, and about 1,500 whooper swans passed Kalajoki a week earlier. The month's biggest surprise was a storm petrel, a seabird of the open ocean, found at Pirkkala on 11 November.",
+        "fi": "BirdLife Suomen 20.11. julkaiseman lintutilanteen mukaan marraskuu on ollut tavallista lämpimämpi. Lappeenrannan Konnunsuolla oli yhä yli 5 000 valkoposkihanhea, Vesilahdella laskettiin yli 5 000 isokoskeloa, ja Kalajoen kautta muutti viikkoa aiemmin noin 1 500 laulujoutsenta. Kuukauden yllätys oli avomerellä elävä myrskykeiju, joka löytyi Pirkkalasta 11.11.",
+        "sv": "Enligt BirdLife Suomis fågelrapport den 20 november har november varit varmare än vanligt. Över 5 000 vitkindade gäss fanns fortfarande vid Konnunsuo i Villmanstrand, över 5 000 storskrakar räknades i Vesilax och omkring 1 500 sångsvanar drog förbi Kalajoki en vecka tidigare. Månadens överraskning var en stormsvala, en havsfågel från öppna havet, som hittades i Birkala den 11 november."
+      }
+    },
+    {
+      "id": "2026-11-06-autumn-migration-winter-visitors",
+      "date": "2026-11-06",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/lintutilanne-20261106/",
+      "title": {
+        "en": "Autumn migration winds down as winter visitors arrive in Finland",
+        "fi": "Syysmuutto hiljenee ja talvehtijat saapuvat Suomeen",
+        "sv": "Höstflyttningen ebbar ut och vintergästerna kommer till Finland"
+      },
+      "summary": {
+        "en": "BirdLife Suomi's weekly report of 6 November says autumn migration is fading. In early November 5,300 taiga bean geese were counted in Sastamala and 4,000 in Liminka, and about 25,000 long-tailed ducks were seen off Hanko. More than 400 purple sandpipers were at Jurmo in Parainen, and about 50 northern hawk owls were reported during the week.",
+        "fi": "BirdLife Suomen 6.11. julkaiseman lintutilanteen mukaan syysmuutto on hiljenemässä. Marraskuun alussa Sastamalassa laskettiin 5 300 ja Limingassa 4 000 taigametsähanhea, ja Hangossa nähtiin noin 25 000 allia. Paraisten Jurmossa oli yli 400 merisirriä, ja hiiripöllöjä havaittiin viikon aikana viitisenkymmentä.",
+        "sv": "Enligt BirdLife Suomis fågelrapport den 6 november håller höstflyttningen på att avta. I början av november räknades 5 300 taigasädgäss i Sastamala och 4 000 i Limingo, och omkring 25 000 alfåglar sågs vid Hangö. På Jurmo i Pargas fanns över 400 skärsnäppor, och ett femtiotal hökugglor rapporterades under veckan."
+      }
+    },
+    {
+      "id": "2026-11-04-eu-nature-directives-review",
+      "date": "2026-11-04",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/11/04/press-release-von-der-leyens-commission-threatens-to-dismantle-eu-nature-laws-despite-opposition-from-member-states-and-1-25-million-citizens/",
+      "title": {
+        "en": "EU Commission puts a review of the Birds and Habitats Directives on its 2027 agenda",
+        "fi": "EU-komissio ottaa lintu- ja luontodirektiivien tarkastelun vuoden 2027 ohjelmaansa",
+        "sv": "EU-kommissionen tar upp en översyn av fågel- och habitatdirektiven i sitt program för 2027"
+      },
+      "summary": {
+        "en": "The European Commission's 2027 Work Programme puts a review of the Birds and Habitats Directives, the basis of Natura 2000, back on the table. BirdLife and its partners oppose reopening the laws, noting that 1.25 million people signed the #HandsOffNature petition. France, Germany, Hungary, Luxembourg and Spain also criticised the plan.",
+        "fi": "Euroopan komission vuoden 2027 työohjelma ottaa jälleen esiin lintudirektiivin ja luontodirektiivin tarkastelun. Ne ovat Natura 2000 -verkoston perusta. BirdLife ja sen kumppanit vastustavat lakien avaamista ja muistuttavat, että 1,25 miljoonaa ihmistä allekirjoitti #HandsOffNature-vetoomuksen. Myös Ranska, Saksa, Unkari, Luxemburg ja Espanja arvostelivat suunnitelmaa.",
+        "sv": "Europeiska kommissionens arbetsprogram för 2027 tar åter upp en översyn av fågeldirektivet och habitatdirektivet, som är grunden för Natura 2000. BirdLife och dess partner motsätter sig att lagarna öppnas och påpekar att 1,25 miljoner människor skrev under uppropet #HandsOffNature. Även Frankrike, Tyskland, Ungern, Luxemburg och Spanien kritiserade planen."
+      }
+    },
+    {
+      "id": "2026-11-03-italy-booted-eagle-illegal-killing",
+      "date": "2026-11-03",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/11/03/booted-eagle-shot-dead-in-italy-the-eighth-illegal-killing-case-in-one-month/",
+      "title": {
+        "en": "Booted eagle shot in Italy: eighth illegal killing case since the hunting season opened",
+        "fi": "Kääpiökotka ammuttiin Italiassa – kahdeksas laiton tapaus metsästyskauden alun jälkeen",
+        "sv": "Dvärgörn skjuten i Italien – åttonde fallet av illegal jakt sedan jaktsäsongen öppnade"
+      },
+      "summary": {
+        "en": "A booted eagle migrating back to Africa was found injured in the Lazio region and died despite rescue. BirdLife and its Italian partner Lipu count at least eight protected birds illegally killed since the hunting season reopened on 20 September 2026, including a peregrine falcon, a hobby and a grey heron. On average 5.6 million birds are killed illegally in Italy each year.",
+        "fi": "Afrikkaan muuttamassa ollut kääpiökotka löytyi loukkaantuneena Lazion alueelta ja kuoli pelastusyrityksestä huolimatta. BirdLife ja sen italialainen kumppani Lipu ovat laskeneet vähintään kahdeksan laittomasti tapettua suojeltua lintua metsästyskauden alettua 20.9.2026, muun muassa muuttohaukan, nuolihaukan ja harmaahaikaran. Italiassa tapetaan laittomasti keskimäärin 5,6 miljoonaa lintua vuodessa.",
+        "sv": "En dvärgörn på väg tillbaka till Afrika hittades skadad i regionen Lazio och dog trots räddningsförsök. BirdLife och dess italienska partner Lipu räknar minst åtta skyddade fåglar som dödats illegalt sedan jaktsäsongen öppnade den 20 september 2026, bland dem en pilgrimsfalk, en lärkfalk och en gråhäger. I Italien dödas i genomsnitt 5,6 miljoner fåglar illegalt varje år."
+      }
+    },
+    {
+      "id": "2026-10-27-cap-council-position",
+      "date": "2026-10-27",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/10/27/eu-agriculture-ministers-choose-fewer-conditions-and-more-flexibility-for-cap-spending-just-when-europe-needs-the-opposite/",
+      "title": {
+        "en": "EU farm ministers loosen nature conditions in post-2027 farm policy, BirdLife says",
+        "fi": "BirdLife: EU:n maatalousministerit löysäävät luontoehtoja vuoden 2027 jälkeisessä maatalouspolitiikassa",
+        "sv": "BirdLife: EU:s jordbruksministrar luckrar upp naturvillkoren i jordbrukspolitiken efter 2027"
+      },
+      "summary": {
+        "en": "On 27 October BirdLife criticised the position EU agriculture ministers adopted on the Common Agricultural Policy after 2027. According to BirdLife, the Council text drops the protection of groundwater from pollution and does not secure permanent grasslands. BirdLife asks EU leaders to reserve at least 35% of the CAP budget for nature-friendly and climate-resilient farming.",
+        "fi": "BirdLife arvosteli 27. lokakuuta EU:n maatalousministerien kantaa vuoden 2027 jälkeiseen yhteiseen maatalouspolitiikkaan (CAP). BirdLifen mukaan neuvoston tekstistä on poistettu pohjaveden suojelu saasteilta, eikä se turvaa pysyviä nurmia. Järjestö vaatii EU-johtajia varaamaan vähintään 35 % CAP-budjetista luontoystävälliselle ja ilmastokestävälle maataloudelle.",
+        "sv": "Den 27 oktober kritiserade BirdLife den ståndpunkt som EU:s jordbruksministrar antog om den gemensamma jordbrukspolitiken (CAP) efter 2027. Enligt BirdLife har rådets text strukit skyddet av grundvatten mot föroreningar och tryggar inte permanenta gräsmarker. BirdLife vill att EU-ledarna reserverar minst 35 % av CAP-budgeten för naturvänligt och klimattåligt jordbruk."
+      }
+    },
+    {
+      "id": "2026-10-21-nutcracker-nuthatch-irruption",
+      "date": "2026-10-21",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/pahkinanpurijoilla-hieno-vaellussyksy/",
+      "title": {
+        "en": "Record autumn movements of nutcrackers and nuthatches in Finland",
+        "fi": "Pähkinähakit ja pähkinänakkelit vaeltavat tänä syksynä poikkeuksellisen runsaina",
+        "sv": "Nötkråkor och nötväckor vandrar i ovanligt stort antal i Finland i höst"
+      },
+      "summary": {
+        "en": "BirdLife Suomi reports that about eight times more migrating nutcrackers were seen from July to 20 October than the 2007–2025 average, with up to 411 birds in a day at Kristinestad. Migrating nuthatches were seven times above average, including 79 at the Hanko bird observatory on 15 October.",
+        "fi": "BirdLife Suomen mukaan muuttavia pähkinähakkeja nähtiin 1.7.–20.10. noin kahdeksan kertaa vuosien 2007–2025 keskiarvoa enemmän; suurin päiväsumma oli 411 lintua Kristiinankaupungissa. Muuttavia pähkinänakkeleita oli seitsenkertaisesti keskiarvoon nähden, esimerkiksi 79 Hangon lintuasemalla 15.10.",
+        "sv": "Enligt BirdLife Suomi sågs omkring åtta gånger fler flyttande nötkråkor mellan 1 juli och 20 oktober än genomsnittet för 2007–2025, med upp till 411 fåglar på en dag i Kristinestad. Flyttande nötväckor var sju gånger fler än normalt, bland annat 79 vid Hangö fågelstation den 15 oktober."
+      }
+    },
+    {
+      "id": "2026-10-20-waxwing-window-collisions",
+      "date": "2026-10-20",
+      "source": "BirdLife Suomi",
+      "url": "https://www.birdlife.fi/tiedote-20261020/",
+      "title": {
+        "en": "Waxwings are dying in window collisions in southern Finland",
+        "fi": "Tilhiä kuolee ikkunatörmäyksissä Etelä-Suomessa",
+        "sv": "Sidensvansar dör i fönsterkollisioner i södra Finland"
+      },
+      "summary": {
+        "en": "BirdLife Suomi says flocks of tens of waxwings have died or been injured this autumn after flying into glass, mostly near rowan trees in southern Finland. Millions of birds die in window collisions in Finland every year. Stickers, films, UV-patterned glass, curtains or blinds make windows visible to birds.",
+        "fi": "BirdLife Suomen mukaan tänä syksynä kymmenien tilhien parvia on kuollut tai loukkaantunut lasiin törmättyään, etenkin pihlajien lähellä Etelä-Suomessa. Suomessa kuolee vuosittain miljoonia lintuja ikkunatörmäyksissä. Tarrat, kalvot, UV-kuvioitu lasi, verhot tai sälekaihtimet tekevät ikkunasta linnuille näkyvän.",
+        "sv": "Enligt BirdLife Suomi har flockar med tiotals sidensvansar dött eller skadats i höst efter att ha flugit in i glas, främst nära rönnar i södra Finland. Varje år dör miljontals fåglar i fönsterkollisioner i Finland. Dekaler, film, UV-mönstrat glas, gardiner eller persienner gör fönstren synliga för fåglarna."
+      }
+    },
+    {
+      "id": "2026-10-19-cop17-birds",
+      "date": "2026-10-19",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/10/19/what-cop17-must-deliver-for-birds-and-nature/",
+      "title": {
+        "en": "Biodiversity summit COP17 opens with the first global progress review",
+        "fi": "Luontokokous COP17 tekee ensimmäisen maailmanlaajuisen välitarkastelun",
+        "sv": "Naturtoppmötet COP17 gör den första globala lägesgenomgången"
+      },
+      "summary": {
+        "en": "Governments met in Yerevan, Armenia, on 19–30 October 2026 for COP17 of the Convention on Biological Diversity, the first global review of progress towards the 2030 nature targets. BirdLife points to its new report on migratory birds: 45% of the 1,843 species assessed are declining. It asks for faster protection and restoration and fewer harmful subsidies.",
+        "fi": "Hallitukset kokoontuivat 19.–30.10.2026 Jerevanissa Armeniassa biologista monimuotoisuutta koskevan yleissopimuksen COP17-kokoukseen, jossa tarkastellaan ensimmäistä kertaa edistymistä kohti vuoden 2030 luontotavoitteita. BirdLife muistuttaa uudesta muuttolinturaportistaan: arvioiduista 1 843 lajista 45 % vähenee. Järjestö vaatii nopeampaa suojelua ja ennallistamista sekä haitallisten tukien karsimista.",
+        "sv": "Regeringar möttes 19–30 oktober 2026 i Jerevan i Armenien till COP17 under konventionen om biologisk mångfald, den första globala genomgången av framstegen mot 2030 års naturmål. BirdLife hänvisar till sin nya rapport om flyttfåglar: 45 % av de 1 843 bedömda arterna minskar. Organisationen kräver snabbare skydd och restaurering och färre skadliga subventioner."
+      }
+    },
+    {
+      "id": "2026-10-13-malta-illegal-killing",
+      "date": "2026-10-13",
+      "source": "BirdLife International",
+      "url": "https://www.birdlife.org/news/2026/10/13/massive-killing-of-protected-birds-in-malta/",
+      "title": {
+        "en": "Illegal killing of protected birds surged in Malta in September",
+        "fi": "Suojeltujen lintujen laiton tappaminen yleistyi Maltalla syyskuussa",
+        "sv": "Olaglig jakt på skyddade fåglar ökade kraftigt på Malta i september"
+      },
+      "summary": {
+        "en": "BirdLife Malta reports that illegal shooting of migrating birds reached unprecedented levels in September 2026, after heavy Mediterranean storms. Hundreds of turtle doves were shot after their hunting season had closed, along with many black storks, rollers and kestrels; a hobby was found shot in a school. Meanwhile the Maltese government is considering weaker penalties.",
+        "fi": "BirdLife Maltan mukaan muuttolintujen laiton ampuminen nousi syyskuussa 2026 ennennäkemättömälle tasolle Välimeren rajujen myrskyjen jälkeen. Satoja turturikyyhkyjä ammuttiin, vaikka niiden metsästyskausi oli jo päättynyt, ja lisäksi paljon mustahaikaroita, sininärhiä ja tuulihaukkoja. Yksi nuolihaukka löytyi ammuttuna koulusta. Maltan hallitus harkitsee samaan aikaan rangaistusten lieventämistä.",
+        "sv": "Enligt BirdLife Malta nådde den olagliga skjutningen av flyttfåglar en aldrig tidigare skådad nivå i september 2026, efter kraftiga stormar i Medelhavet. Hundratals turturduvor sköts trots att jaktsäsongen hade tagit slut, liksom många svarta storkar, blåkråkor och tornfalkar. En lärkfalk hittades skjuten vid en skola. Samtidigt överväger Maltas regering mildare straff."
+      }
+    },
     {
       "id": "2026-10-09-great-tit-record",
       "date": "2026-10-09",

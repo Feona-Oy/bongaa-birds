@@ -1,63 +1,47 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>BongaaBirds</title>
 <!-- fonts:start -->
+<link rel="icon" type="image/png" href="images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <!-- fonts:end -->
 <style>
+@font-face{font-family:"Fraunces Fallback";src:local("Georgia");size-adjust:98%}
 :root{
-  --bg:#F4F5F1;
-  --surface:#FDFDFB;
-  --panel:#E4EEF6;
+  color-scheme:light;
+  --bg:#F8F7F2;
+  --surface:#FFFEFB;
+  --panel:#F0EEE4;
   --field:#FFFFFF;
-  --ink:#0F2F44;
-  --muted:#46596A;
-  --line:#D5DEE5;
-  --brand:#095C8E;
-  --brand-strong:#074A73;
+  --ink:#12283A;
+  --muted:#5B6770;
+  --line:#E3DFD1;
+  --brand:#1D5C55;
+  --brand-strong:#154641;
   --brand-ink:#FFFFFF;
-  --signal:#127F78;
+  --signal:#1E7F73;
   --ok:#1C6B3C;
   --ok-bg:#E3F3E8;
   --err:#9E2F28;
   --err-bg:#FBE7E5;
   --note:#5E4600;
   --note-bg:#FFF3D6;
-  --header-bg:rgba(244,245,241,.92);
-  --shadow:0 1px 2px rgba(15,47,68,.06),0 12px 32px rgba(15,47,68,.10);
-  --band:#095C8E;
+  --header-bg:rgba(248,247,242,.9);
+  --shadow:0 1px 2px rgba(18,40,58,.05),0 18px 44px rgba(18,40,58,.12);
+  --band:#173F3B;
   --band-ink:#FFFFFF;
-  --band-muted:#D3E6F3;
-  --band-line:rgba(255,255,255,.24);
-  --display-bg:#0D1F3A;
+  --band-muted:#CFE0DB;
+  --band-line:rgba(255,255,255,.22);
+  --display-bg:#12283A;
   --display-ink:#EAF6FF;
   --display-muted:#9FB6CC;
   --display-signal:#5EE0D2;
   --display-grid:rgba(158,214,236,.18);
-  --radius:16px;
-  --font-display:"Montserrat","Segoe UI",Arial,sans-serif;
-  --font-body:"Nunito Sans","Segoe UI",Arial,sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0B1A26; --surface:#102536; --panel:#14324A; --field:#0B1A26;
-    --ink:#E9F0F5; --muted:#A7BAC8; --line:#244257;
-    --brand:#62B6E8; --brand-strong:#8FCDF2; --brand-ink:#06243A; --signal:#5EE0D2;
-    --ok:#86D9A2; --ok-bg:#12321F; --err:#FF9E94; --err-bg:#3A1714; --note:#F3DDA0; --note-bg:#33280C;
-    --header-bg:rgba(11,26,38,.9);
-    --shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px rgba(0,0,0,.35);
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0B1A26; --surface:#102536; --panel:#14324A; --field:#0B1A26;
-  --ink:#E9F0F5; --muted:#A7BAC8; --line:#244257;
-  --brand:#62B6E8; --brand-strong:#8FCDF2; --brand-ink:#06243A; --signal:#5EE0D2;
-  --ok:#86D9A2; --ok-bg:#12321F; --err:#FF9E94; --err-bg:#3A1714; --note:#F3DDA0; --note-bg:#33280C;
-  --header-bg:rgba(11,26,38,.9);
-  --shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px rgba(0,0,0,.35);
-  color-scheme:dark;
+  --radius:28px;
+  --font-display:"DM Sans","Segoe UI",Arial,sans-serif;
+  --font-body:"DM Sans","Segoe UI",Arial,sans-serif;
+  --font-serif:"Fraunces",Georgia,"Times New Roman",serif;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -69,7 +53,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:var(--brand);text-underline-offset:.18em}
 a:hover{color:var(--brand-strong)}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
-h1,h2,h3,h4{font-family:var(--font-display);color:var(--ink);margin:0;text-wrap:balance}
+h1,h2,h3,h4{font-family:var(--font-serif);font-weight:600;color:var(--ink);margin:0;text-wrap:balance}
 p,ul,ol,dl,dd,figure{margin:0}
 p{text-wrap:pretty}
 [id]{scroll-margin-top:84px}
@@ -81,15 +65,19 @@ p{text-wrap:pretty}
 /* ---------- header ---------- */
 .site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--header-bg);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
 .header-row{position:relative;display:flex;align-items:center;gap:10px;min-height:64px}
-.brand{display:inline-flex;align-items:center;gap:10px;margin-right:auto;color:var(--ink);text-decoration:none;font:800 1.15rem/1 var(--font-display);letter-spacing:-.01em;white-space:nowrap}
+.brand{display:inline-flex;align-items:center;gap:12px;margin-right:auto;color:var(--ink);text-decoration:none;font:700 1.4rem/1 var(--font-display);letter-spacing:-.01em;white-space:nowrap}
 .brand:hover{color:var(--ink)}
-.mark{width:32px;height:32px;flex:none}
+.mark{width:44px;height:44px;flex:none;border-radius:11px}
 .mark .disc{fill:var(--display-bg)}
 .mark .ring{fill:none;stroke:var(--display-signal);stroke-width:2.2;stroke-linecap:round}
 .mark .bars rect{fill:var(--display-ink)}
 .nav{display:flex;align-items:center;gap:2px}
-.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.94rem;padding:8px 9px;border-radius:8px;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.97rem;padding:8px 9px;border-radius:8px;white-space:nowrap}
 .nav a:hover{background:var(--panel);color:var(--ink)}
+.btn.nav-cta{display:none;flex:none;padding:10px 20px;min-height:0;border-color:var(--line);background:var(--surface);color:var(--ink);font-weight:700;font-size:.95rem}
+.btn.nav-cta:hover{border-color:var(--brand);color:var(--ink)}
+@media (min-width:1180px){.btn.nav-cta{display:inline-flex}}
+@media (max-width:959px){.hero-wave{display:none}}
 .lang-switch{display:inline-flex;gap:2px;padding:2px;border:1.5px solid var(--line);border-radius:999px;flex:none}
 .lang-switch button{border:0;background:transparent;color:var(--muted);font:700 .76rem/1 var(--font-display);letter-spacing:.06em;padding:8px 9px;border-radius:999px;cursor:pointer}
 .lang-switch button:hover{color:var(--ink)}
@@ -104,7 +92,7 @@ p{text-wrap:pretty}
 }
 @media (max-width:400px){
   .brand{font-size:1.02rem;gap:8px}
-  .mark{width:28px;height:28px}
+  .mark{width:34px;height:34px}
   .lang-switch button{padding:8px 7px}
 }
 
@@ -114,12 +102,12 @@ p{text-wrap:pretty}
 .band{background:var(--panel)}
 .section-head{display:grid;gap:12px;max-width:46rem;margin-bottom:clamp(28px,4vw,48px)}
 .kicker{font:700 .8rem/1.3 var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
-h2{font-weight:800;font-size:clamp(1.75rem,1.25rem + 1.8vw,2.6rem);line-height:1.12;letter-spacing:-.02em}
+h2{font-weight:600;font-size:clamp(1.75rem,1.25rem + 1.8vw,2.6rem);line-height:1.12;letter-spacing:-.02em}
 .body-lead{font-size:1.12rem;color:var(--muted)}
 .fine{font-size:.9rem;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border:2px solid transparent;border-radius:999px;font:700 1rem/1.2 var(--font-display);text-decoration:none;text-align:center;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
-.btn-primary{background:var(--brand);color:var(--brand-ink)}
-.btn-primary:hover{background:var(--brand-strong);color:var(--brand-ink)}
+.btn-primary{background:linear-gradient(135deg,#1B5A64,#2A6A4F);color:var(--brand-ink);box-shadow:0 8px 20px rgba(27,90,100,.25)}
+.btn-primary:hover{background:linear-gradient(135deg,#154B54,#225841);color:var(--brand-ink)}
 .btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
 .btn-ghost:hover{border-color:var(--brand);color:var(--ink)}
 .btn-outline{background:transparent;border-color:var(--brand);color:var(--brand)}
@@ -127,31 +115,60 @@ h2{font-weight:800;font-size:clamp(1.75rem,1.25rem + 1.8vw,2.6rem);line-height:1
 .btn[disabled]{opacity:.6;cursor:progress}
 
 /* ---------- hero ---------- */
-.hero{padding-block:clamp(40px,6vw,88px) clamp(56px,8vw,104px)}
+.hero{position:relative;overflow:hidden;padding-block:clamp(36px,5vw,72px) clamp(48px,7vw,88px)}
+.hero-wave{position:absolute;left:38%;top:30%;width:42%;height:30%;opacity:.5;pointer-events:none;z-index:0}
+.hero-wave rect{fill:#D9D2C0}
+.hero-grid{position:relative;z-index:1}
 .hero-grid{display:grid;gap:clamp(32px,5vw,64px);align-items:center}
 .hero-copy{min-width:0}
-.eyebrow{display:flex;align-items:center;gap:10px;font:700 .82rem/1.35 var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
-.eyebrow::before{content:"";width:28px;height:2px;flex:none;background:currentColor}
-h1{margin-top:18px;font-weight:800;font-size:clamp(2.3rem,1.45rem + 3.4vw,3.9rem);line-height:1.04;letter-spacing:-.025em}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font:500 .85rem/1.3 var(--font-display);letter-spacing:.1em;text-transform:uppercase;color:#2C5E45}
+.eyebrow::before{content:"\2726";font-size:.95rem;line-height:1}
+h1{margin-top:22px;font-weight:600;font-size:clamp(2.5rem,1.5rem + 3.9vw,4.4rem);line-height:1.04;letter-spacing:-.02em}
 .lead{margin-top:20px;max-width:36em;font-size:clamp(1.1rem,1rem + .4vw,1.3rem);color:var(--muted)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.hero-note{margin-top:18px;font-size:.95rem;color:var(--muted)}
+.hero-note{margin-top:20px;font-size:1rem;color:var(--muted);max-width:34em}
+.hero-partners{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);max-width:36rem}
+.hero-partners-h{font-size:.85rem;font-weight:500;color:var(--muted);margin-bottom:6px}
+.hero-partners-list{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:.9rem;font-weight:600;color:var(--ink)}
+.hero-partners-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid transparent}
+.hero-partners-list a:hover{color:var(--brand);border-bottom-color:currentColor}
+.hero-partners-list .dot{color:#8A969E;font-weight:400}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;margin:0;padding:6px 16px 6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;font:500 .88rem/1.3 var(--font-display);color:var(--ink)}
+.hero-badge img{height:28px;width:auto;flex:none}
+.hero-badge img.tb{height:30px}
+a.hero-badge{text-decoration:none}
+a.hero-badge:hover{border-color:var(--brand);color:var(--ink)}
 .hero-media{position:relative;min-width:0}
-.hero-media img{width:100%;aspect-ratio:1600/1195;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
-.detect{position:absolute;left:-36px;bottom:-36px;width:min(264px,74%);display:grid;gap:6px;padding:14px 16px 12px;border-radius:14px;background:var(--display-bg);color:var(--display-ink);box-shadow:0 14px 36px rgba(5,20,40,.38)}
-.detect-label{display:flex;align-items:center;gap:8px;font:700 .68rem/1.2 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--display-signal)}
-.detect-label::before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:var(--display-signal);box-shadow:0 0 0 4px rgba(94,224,210,.18)}
-.detect-species{font:700 1.08rem/1.25 var(--font-display)}
-.detect-species i{font:italic 400 .9rem/1.2 var(--font-body);color:var(--display-muted)}
+.hero-media img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:52% 50%;border-radius:var(--radius);box-shadow:var(--shadow)}
+.detect{position:absolute;left:-40px;bottom:-32px;width:min(300px,78%);display:grid;gap:8px;padding:16px 18px 14px;border-radius:22px;background:rgba(255,254,251,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);color:var(--ink);box-shadow:0 18px 44px rgba(18,40,58,.18);--display-muted:#5B6770;--display-signal:#2A9D8F;--display-grid:rgba(18,40,58,.12)}
+.detect-label{display:flex;align-items:center;gap:8px;font:500 .72rem/1.2 var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:#2C5E45}
+.detect-label::before{content:"";width:8px;height:8px;flex:none;border-radius:50%;background:#E4472F;box-shadow:0 0 0 4px rgba(228,71,47,.16)}
+.detect-species{font:600 1.2rem/1.25 var(--font-display)}
+.detect-species i{display:block;font:italic 400 .95rem/1.3 var(--font-body);color:var(--display-muted)}
 .detect-meta{font-size:.8rem;color:var(--display-muted);font-variant-numeric:tabular-nums}
 .sono{display:block;width:100%;height:auto}
 .sono-grid line{stroke:var(--display-grid);stroke-width:1}
 .sono-axis text{fill:var(--display-muted);font:600 8px var(--font-body)}
 .sono-window{fill:none;stroke:var(--display-signal);stroke-opacity:.5;stroke-dasharray:3 3}
 .sono-notes path{fill:none;stroke:var(--display-signal);stroke-width:5;stroke-linecap:round}
+.detect-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px;padding-top:10px;border-top:1px solid rgba(18,40,58,.1)}
+.play-btn{display:inline-flex;align-items:center;gap:7px;flex:none;padding:6px 12px;border:1px solid #DCE0E2;border-radius:9px;background:#fff;color:var(--ink);font:600 .82rem/1.2 var(--font-display);cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.play-btn:hover{background:#E9F2F0}
+.play-btn svg{width:11px;height:11px;fill:currentColor}
+.play-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.detect-row{display:flex;align-items:center;gap:12px}
+.detect-avatar{width:46px;height:46px;flex:none;border-radius:11px;border:1px solid rgba(255,255,255,.85)}
+.wave{display:block;width:100%;height:auto;max-height:44px;margin-top:4px;overflow:visible}
+.wave-bar{fill:#5B9A94;transform-box:fill-box;transform-origin:center;transition:fill .15s}
+.wave-bar.hi{fill:#3B827B}
+.wave-bar.on{fill:#12534C}
+@keyframes waveDance{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.detect.playing .wave-bar{animation:waveDance .42s ease-in-out infinite alternate;animation-delay:var(--d)}
+@media (prefers-reduced-motion:reduce){.detect.playing .wave-bar{animation:none}}
 @media (prefers-reduced-motion:no-preference){
   .detect-label::before{animation:pulse 2.4s ease-in-out infinite}
-  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(94,224,210,0)}}
+  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(228,71,47,0)}}
 }
 @media (min-width:960px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
 @media (max-width:959px){.detect{position:relative;left:auto;bottom:auto;width:min(280px,86%);margin:-56px 14px 0 auto}}
@@ -303,6 +320,7 @@ legend{padding:0;margin-bottom:6px}
 .footer-grid{display:grid;gap:36px}
 .footer-brand{display:grid;gap:14px;align-content:start;max-width:30rem}
 .footer-logo{width:180px;margin-left:-4px}
+.footer-bb{width:120px;height:120px;border-radius:16px}
 .footer-quip{font-style:italic}
 .footer-cols{display:grid;gap:32px}
 .footer-h{font:700 .78rem/1.3 var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--band-ink)!important}
@@ -322,7 +340,7 @@ legend{padding:0;margin-bottom:6px}
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href="#top">
-      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><circle class="disc" cx="16" cy="16" r="15.5"/><path class="ring" d="M16 4.5A11.5 11.5 0 1 1 4.5 16"/><g class="bars"><rect x="9.6" y="13.6" width="2.4" height="4.8" rx="1.2"/><rect x="13.3" y="9.8" width="2.4" height="12.4" rx="1.2"/><rect x="17" y="11.8" width="2.4" height="8.4" rx="1.2"/><rect x="20.7" y="14.2" width="2.4" height="3.6" rx="1.2"/></g></svg>
+      <img class="mark" src="images/bongaabirds-mark.png" width="192" height="192" alt="">
       <span>BongaaBirds</span>
     </a>
     <nav class="nav" id="site-nav" aria-label="Main" data-i18n-aria="nav.aria">
@@ -338,6 +356,7 @@ legend{padding:0;margin-bottom:6px}
       <button type="button" data-set-lang="fi" lang="fi" title="Suomi" aria-pressed="false">FI</button>
       <button type="button" data-set-lang="sv" lang="sv" title="Svenska" aria-pressed="false">SV</button>
     </div>
+    <a class="btn nav-cta" href="#preorder" data-i18n="nav.start">Get started</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-i18n-aria="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
@@ -345,6 +364,7 @@ legend{padding:0;margin-bottom:6px}
 <main id="main">
 
 <section class="hero" id="top">
+  <svg class="hero-wave" viewBox="0 0 650 100" preserveAspectRatio="none" aria-hidden="true"><rect x="2" y="43.3" width="5" height="13.4" rx="2.5"/><rect x="16" y="40.0" width="5" height="20.1" rx="2.5"/><rect x="30" y="36.5" width="5" height="26.9" rx="2.5"/><rect x="44" y="34.1" width="5" height="31.8" rx="2.5"/><rect x="58" y="33.6" width="5" height="32.7" rx="2.5"/><rect x="72" y="35.5" width="5" height="29.0" rx="2.5"/><rect x="86" y="39.2" width="5" height="21.5" rx="2.5"/><rect x="100" y="43.5" width="5" height="13.1" rx="2.5"/><rect x="114" y="46.5" width="5" height="7.1" rx="2.5"/><rect x="128" y="46.7" width="5" height="6.7" rx="2.5"/><rect x="142" y="43.2" width="5" height="13.6" rx="2.5"/><rect x="156" y="36.4" width="5" height="27.3" rx="2.5"/><rect x="170" y="27.6" width="5" height="44.7" rx="2.5"/><rect x="184" y="19.3" width="5" height="61.3" rx="2.5"/><rect x="198" y="14.0" width="5" height="72.1" rx="2.5"/><rect x="212" y="13.3" width="5" height="73.4" rx="2.5"/><rect x="226" y="17.7" width="5" height="64.5" rx="2.5"/><rect x="240" y="26.2" width="5" height="47.7" rx="2.5"/><rect x="254" y="36.0" width="5" height="28.0" rx="2.5"/><rect x="268" y="43.9" width="5" height="12.2" rx="2.5"/><rect x="282" y="47.0" width="5" height="6.0" rx="2.5"/><rect x="296" y="43.5" width="5" height="12.9" rx="2.5"/><rect x="310" y="33.8" width="5" height="32.4" rx="2.5"/><rect x="324" y="22.0" width="5" height="56.0" rx="2.5"/><rect x="338" y="11.7" width="5" height="76.5" rx="2.5"/><rect x="352" y="6.1" width="5" height="87.8" rx="2.5"/><rect x="366" y="6.7" width="5" height="86.7" rx="2.5"/><rect x="380" y="13.0" width="5" height="74.1" rx="2.5"/><rect x="394" y="22.9" width="5" height="54.1" rx="2.5"/><rect x="408" y="33.7" width="5" height="32.7" rx="2.5"/><rect x="422" y="42.2" width="5" height="15.6" rx="2.5"/><rect x="436" y="46.6" width="5" height="6.8" rx="2.5"/><rect x="450" y="46.2" width="5" height="7.5" rx="2.5"/><rect x="464" y="42.1" width="5" height="15.9" rx="2.5"/><rect x="478" y="36.0" width="5" height="28.0" rx="2.5"/><rect x="492" y="30.3" width="5" height="39.4" rx="2.5"/><rect x="506" y="26.9" width="5" height="46.2" rx="2.5"/><rect x="520" y="26.7" width="5" height="46.6" rx="2.5"/><rect x="534" y="29.6" width="5" height="40.8" rx="2.5"/><rect x="548" y="34.4" width="5" height="31.2" rx="2.5"/><rect x="562" y="39.7" width="5" height="20.6" rx="2.5"/><rect x="576" y="44.0" width="5" height="12.1" rx="2.5"/><rect x="590" y="46.4" width="5" height="7.2" rx="2.5"/><rect x="604" y="47.0" width="5" height="6.0" rx="2.5"/><rect x="618" y="46.3" width="5" height="7.5" rx="2.5"/><rect x="632" y="45.3" width="5" height="9.5" rx="2.5"/></svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow" data-i18n="hero.eyebrow">Bird listening stations built by pupils</p>
@@ -354,20 +374,35 @@ legend{padding:0;margin-bottom:6px}
         <a class="btn btn-primary" href="#order" data-i18n="cta.preorder">Pre-order a station</a>
         <a class="btn btn-ghost" href="#community" data-i18n="cta.join">Join the community</a>
       </div>
-      <p class="hero-note" data-i18n="hero.note">Pre-ordering is free and non-binding. First pilots in spring 2027.</p>
+      <p class="hero-note" data-i18n="hero.note">Pre-ordering is free and non-binding. Pilots with education centres have been running since autumn 2026. A pilot in Helsinki schools is approved and starts in spring 2027.</p>
+      <div class="hero-partners">
+        <p class="hero-partners-h" data-i18n="hero.partners">In partnership with</p>
+        <p class="hero-partners-list">
+          <a href="https://www.helsinki.fi/en/networks/helsinki-education-hub/incubator/portfolio-collection-innovation-and-impact" target="_blank" rel="noopener">Helsinki Education Hub (<span data-i18n="hero.badge">Incubator cohort 5</span>)</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <a href="https://testbed.hel.fi/en/edtech/" target="_blank" rel="noopener">Testbed Helsinki</a>
+          <span class="dot" aria-hidden="true">·</span>
+          <span data-i18n="hero.testbed">EdTech pilot approved</span>
+        </p>
+      </div>
     </div>
     <figure class="hero-media">
       <img src="images/station-birdhouse.jpg" width="1600" height="1195" fetchpriority="high" alt="A BongaaBirds listening station in a wooden birdhouse-style case on a school wall" data-i18n-alt="hero.alt">
       <div class="detect">
         <p class="detect-label" data-i18n="det.label">Example detection</p>
-        <p class="detect-species"><span data-i18n="det.species">Great tit</span> <i lang="la">Parus major</i></p>
-        <svg class="sono" viewBox="0 0 248 78" role="img" aria-label="Sonogram of a great tit's two-note song, frequencies 2–8 kHz" data-i18n-aria="det.aria">
-          <g class="sono-grid"><line x1="30" y1="8" x2="246" y2="8"/><line x1="30" y1="26" x2="246" y2="26"/><line x1="30" y1="44" x2="246" y2="44"/><line x1="30" y1="62" x2="246" y2="62"/></g>
-          <g class="sono-axis"><text x="24" y="11" text-anchor="end">8</text><text x="24" y="29" text-anchor="end">6</text><text x="24" y="47" text-anchor="end">4</text><text x="24" y="65" text-anchor="end">2</text><text x="2" y="76">kHz</text><text x="30" y="76">0 s</text><text x="246" y="76" text-anchor="end" data-i18n="det.t">1.2 s</text></g>
-          <rect class="sono-window" x="38" y="3" width="188" height="64" rx="6"/>
-          <g class="sono-notes"><path d="M48 16L58 21"/><path d="M66 38L84 43"/><path d="M114 16L124 21"/><path d="M132 38L150 43"/><path d="M180 16L190 21"/><path d="M198 38L216 43"/></g>
-        </svg>
-        <p class="detect-meta" data-i18n="det.meta">06:42 · confidence 94%</p>
+        <div class="detect-row">
+          <svg class="detect-avatar" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#CFD9C2"/><ellipse cx="22" cy="34" rx="14" ry="12" fill="#EBD04E"/><path d="M24 24 Q27 34 22 44" stroke="#182024" stroke-width="3.5" fill="none"/><path d="M10 32 L18 24 L14 40 Z" fill="#708948"/><circle cx="27" cy="19" r="9.5" fill="#161E22"/><ellipse cx="28" cy="21" rx="5.5" ry="3.8" fill="#FFFFFF"/><circle cx="30" cy="17.5" r="1.5" fill="#0E1214"/><polygon points="36,17 43,19 36,21" fill="#282E31"/></svg>
+          <p class="detect-species"><span data-i18n="det.species">Great tit</span> <i lang="la">Parus major</i></p>
+        </div>
+        <svg class="wave" viewBox="0 0 256 42" role="img" aria-label="Waveform of a great tit call" data-i18n-aria="det.aria"><g><rect class="wave-bar" style="--d:0.00s" x="2" y="19" width="2.4" height="4" rx="1.2"/><rect class="wave-bar" style="--d:0.03s" x="8" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.06s" x="14" y="15" width="2.4" height="12" rx="1.2"/><rect class="wave-bar" style="--d:0.09s" x="20" y="17" width="2.4" height="8" rx="1.2"/><rect class="wave-bar" style="--d:0.12s" x="26" y="13" width="2.4" height="16" rx="1.2"/><rect class="wave-bar" style="--d:0.15s" x="32" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.18s" x="38" y="10" width="2.4" height="22" rx="1.2"/><rect class="wave-bar hi" style="--d:0.21s" x="44" y="6" width="2.4" height="30" rx="1.2"/><rect class="wave-bar" style="--d:0.24s" x="50" y="13" width="2.4" height="16" rx="1.2"/><rect class="wave-bar" style="--d:0.27s" x="56" y="16" width="2.4" height="10" rx="1.2"/><rect class="wave-bar" style="--d:0.30s" x="62" y="11" width="2.4" height="20" rx="1.2"/><rect class="wave-bar" style="--d:0.33s" x="68" y="15" width="2.4" height="12" rx="1.2"/><rect class="wave-bar" style="--d:0.00s" x="74" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.03s" x="80" y="14" width="2.4" height="14" rx="1.2"/><rect class="wave-bar" style="--d:0.06s" x="86" y="11" width="2.4" height="20" rx="1.2"/><rect class="wave-bar" style="--d:0.09s" x="92" y="16" width="2.4" height="10" rx="1.2"/><rect class="wave-bar" style="--d:0.12s" x="98" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.15s" x="104" y="15" width="2.4" height="12" rx="1.2"/><rect class="wave-bar" style="--d:0.18s" x="110" y="11" width="2.4" height="20" rx="1.2"/><rect class="wave-bar" style="--d:0.21s" x="116" y="8" width="2.4" height="26" rx="1.2"/><rect class="wave-bar" style="--d:0.24s" x="122" y="14" width="2.4" height="14" rx="1.2"/><rect class="wave-bar" style="--d:0.27s" x="128" y="17" width="2.4" height="8" rx="1.2"/><rect class="wave-bar" style="--d:0.30s" x="134" y="12" width="2.4" height="18" rx="1.2"/><rect class="wave-bar" style="--d:0.33s" x="140" y="7" width="2.4" height="28" rx="1.2"/><rect class="wave-bar hi" style="--d:0.00s" x="146" y="3" width="2.4" height="36" rx="1.2"/><rect class="wave-bar hi" style="--d:0.03s" x="152" y="6" width="2.4" height="30" rx="1.2"/><rect class="wave-bar" style="--d:0.06s" x="158" y="10" width="2.4" height="22" rx="1.2"/><rect class="wave-bar hi" style="--d:0.09s" x="164" y="4" width="2.4" height="34" rx="1.2"/><rect class="wave-bar" style="--d:0.12s" x="170" y="9" width="2.4" height="24" rx="1.2"/><rect class="wave-bar" style="--d:0.15s" x="176" y="13" width="2.4" height="16" rx="1.2"/><rect class="wave-bar" style="--d:0.18s" x="182" y="7" width="2.4" height="28" rx="1.2"/><rect class="wave-bar" style="--d:0.21s" x="188" y="11" width="2.4" height="20" rx="1.2"/><rect class="wave-bar" style="--d:0.24s" x="194" y="15" width="2.4" height="12" rx="1.2"/><rect class="wave-bar" style="--d:0.27s" x="200" y="17" width="2.4" height="8" rx="1.2"/><rect class="wave-bar" style="--d:0.30s" x="206" y="12" width="2.4" height="18" rx="1.2"/><rect class="wave-bar" style="--d:0.33s" x="212" y="15" width="2.4" height="12" rx="1.2"/><rect class="wave-bar" style="--d:0.00s" x="218" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.03s" x="224" y="16" width="2.4" height="10" rx="1.2"/><rect class="wave-bar" style="--d:0.06s" x="230" y="14" width="2.4" height="14" rx="1.2"/><rect class="wave-bar" style="--d:0.09s" x="236" y="17" width="2.4" height="8" rx="1.2"/><rect class="wave-bar" style="--d:0.12s" x="242" y="18" width="2.4" height="6" rx="1.2"/><rect class="wave-bar" style="--d:0.15s" x="248" y="19" width="2.4" height="4" rx="1.2"/></g></svg>
+        <div class="detect-foot">
+          <p class="detect-meta" data-i18n="det.meta">06:42 · confidence 94%</p>
+          <button class="play-btn" type="button" aria-pressed="false" title="Synthesised example of the song" data-i18n-title="det.synth">
+            <svg class="ico-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.8v8.4L10 6z"/></svg>
+            <svg class="ico-stop" viewBox="0 0 12 12" aria-hidden="true" hidden><rect x="2.5" y="2" width="2.6" height="8" rx=".8"/><rect x="6.9" y="2" width="2.6" height="8" rx=".8"/></svg>
+            <span class="lbl-play" data-i18n="det.play">Play call</span><span class="lbl-stop" data-i18n="det.stop" hidden>Stop</span>
+          </button>
+        </div>
       </div>
     </figure>
   </div>
@@ -396,7 +431,7 @@ legend{padding:0;margin-bottom:6px}
         <p data-i18n="step3.text">Detections and short bird clips are stored on our own server and shown on the map. Pupils listen to the clips and confirm or correct the AI.</p>
       </li>
     </ol>
-    <p class="section-note" data-i18n="how.note">The map and app open with the first pilots in 2027.</p>
+    <p class="section-note" data-i18n="how.note">The map and app open in 2027.</p>
   </div>
 </section>
 
@@ -423,70 +458,147 @@ legend{padding:0;margin-bottom:6px}
   </div>
 </section>
 
+
 <section class="section rule" id="preorder">
   <div class="wrap">
+
+    <!-- Section heading -->
     <div class="section-head">
       <p class="kicker" data-i18n="of.kicker">Pre-order</p>
       <h2 data-i18n="of.title">Choose what fits you</h2>
     </div>
+
+    <!-- Pricing offers -->
     <div class="offers">
+
+      <!-- Schools -->
       <article class="offer">
         <p class="offer-tag" data-i18n="of1.tag">For schools</p>
         <h3 data-i18n="of1.title">Class package</h3>
-        <p class="price"><span class="price-main" data-i18n="of1.price">2 500 €</span><span class="price-sub" data-i18n="of1.sub">+ 250 € a year</span></p>
+
+        <p class="price">
+          <span class="price-main" data-i18n="of1.price">1 250 €</span>
+          <span class="price-sub" data-i18n="of1.sub">+ €250 a year</span>
+        </p>
+
         <ul class="ticks">
-          <li data-i18n="of1.l1">4 station kits for pupils to build</li>
+          <li data-i18n="of1.l1">2 station kits for pupils to build</li>
           <li data-i18n="of1.l2">Teacher guide and lesson plans</li>
           <li data-i18n="of1.l3">The map and clip checking for the whole class</li>
         </ul>
-        <button class="btn btn-outline" type="button" data-product="Class package (5 kits)" data-i18n="of.choose">Choose</button>
+
+        <button
+          class="btn btn-outline"
+          type="button"
+          data-product="Class package (2 kits)"
+          data-i18n="of.choose"
+        >Choose</button>
       </article>
+
+      <!-- Municipalities and researchers -->
       <article class="offer">
         <p class="offer-tag" data-i18n="of2.tag">For municipalities and researchers</p>
         <h3 data-i18n="of2.title">Ready-made stations</h3>
-        <p class="price"><span class="price-main" data-i18n="of2.price">625 € per station</span><span class="price-sub" data-i18n="of2.sub">+ 150 € a year per station</span></p>
+
+        <p class="price">
+          <span class="price-main" data-i18n="of2.price">750 € per station</span>
+          <span class="price-sub" data-i18n="of2.sub">+ €150 a year per station</span>
+        </p>
+
         <ul class="ticks">
           <li data-i18n="of2.l1">Assembled and tested stations</li>
           <li data-i18n="of2.l2">Data on the map and through an API</li>
-          <li data-i18n="of2.l3">Nature and restoration reports from 2 000 € a year</li>
+          <li data-i18n="of2.l3">Nature and restoration reports from €2,000 a year</li>
         </ul>
-        <button class="btn btn-outline" type="button" data-product="Ready-made stations" data-i18n="of.choose">Choose</button>
+
+        <button
+          class="btn btn-outline"
+          type="button"
+          data-product="Ready-made stations"
+          data-i18n="of.choose"
+        >Choose</button>
       </article>
+
+      <!-- Bird lovers -->
       <article class="offer">
         <p class="offer-tag" data-i18n="of3.tag">For bird lovers</p>
         <h3 data-i18n="of3.title">Home station</h3>
-        <p class="price"><span class="price-main tba" data-i18n="of3.price">Price to be announced</span></p>
+
+        <p class="price">
+          <span class="price-main tba" data-i18n="of3.price">Price to be announced</span>
+        </p>
+
         <ul class="ticks">
           <li data-i18n="of3.l1">For a garden, a summer cottage or a balcony</li>
           <li data-i18n="of3.l2">Your detections on the shared map</li>
           <li data-i18n="of3.l3">Join the waiting list now</li>
         </ul>
-        <button class="btn btn-outline" type="button" data-product="Home station" data-i18n="of.choose">Choose</button>
-      </article>
-    </div>
-    <p class="fine offers-note" data-i18n="of.note">Indicative prices, excluding VAT. We confirm the final price and delivery time before anything is invoiced.</p>
 
+        <button
+          class="btn btn-outline"
+          type="button"
+          data-product="Home station"
+          data-i18n="of.choose"
+        >Choose</button>
+      </article>
+
+    </div>
+
+    <!-- Pricing note -->
+    <p class="fine offers-note" data-i18n="of.note">
+      Indicative prices, excluding VAT. We confirm the final price and delivery time before anything is invoiced.
+    </p>
+
+    <!-- Pre-order section -->
     <div class="order" id="order">
+
+      <!-- Order introduction -->
       <div class="order-intro">
         <h3 data-i18n="ord.title">Pre-order a station</h3>
-        <p class="body-lead" data-i18n="ord.lead">Tell us what you need. We will contact you before the 2027 pilot season.</p>
+
+        <p class="body-lead" data-i18n="ord.lead">
+          Tell us what you need. We will contact you before the 2027 pilot season.
+        </p>
+
         <h4 data-i18n="ord.next">What happens next</h4>
+
         <ol class="next">
           <li data-i18n="ord.n1">We confirm your pre-order by email.</li>
           <li data-i18n="ord.n2">We agree on the price and timing with you before anything is invoiced.</li>
-          <li data-i18n="ord.n3">The first pilots start in spring 2027, and deliveries follow.</li>
+          <li data-i18n="ord.n3">The pilots continue in spring 2027, and deliveries follow.</li>
         </ol>
       </div>
+
+      <!-- Pre-order form -->
       <form class="form-card" id="preorder-form" data-kind="preorder">
+
         <div class="form-grid">
+
+          <!-- Name -->
           <div class="field">
             <label for="po-name" data-i18n="f.name">Name</label>
-            <input id="po-name" name="name" type="text" autocomplete="name" required>
+            <input
+              id="po-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            >
           </div>
+
+          <!-- Email -->
           <div class="field">
             <label for="po-email" data-i18n="f.email">Email</label>
-            <input id="po-email" name="email" type="email" autocomplete="email" required>
+            <input
+              id="po-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            >
           </div>
+
+          <!-- Customer type -->
           <div class="field">
             <label for="po-type" data-i18n="f.type">Who is ordering?</label>
             <select id="po-type" name="customer_type">
@@ -497,23 +609,49 @@ legend{padding:0;margin-bottom:6px}
               <option value="Private person" data-i18n="f.type.private">Private person</option>
             </select>
           </div>
+
+          <!-- Organisation -->
           <div class="field">
-            <label for="po-org"><span data-i18n="f.org">School or organisation</span> <span class="opt" data-i18n="f.opt">(optional)</span></label>
-            <input id="po-org" name="organisation" type="text" autocomplete="organization">
+            <label for="po-org">
+              <span data-i18n="f.org">School or organisation</span>
+              <span class="opt" data-i18n="f.opt">(optional)</span>
+            </label>
+            <input
+              id="po-org"
+              name="organisation"
+              type="text"
+              autocomplete="organization"
+            >
           </div>
+
+          <!-- Product -->
           <div class="field">
             <label for="po-product" data-i18n="f.product">Product</label>
             <select id="po-product" name="product">
-              <option value="Class package (5 kits)" data-i18n="f.p.class">Class package (5 kits)</option>
+              <option value="Class package (2 kits)" data-i18n="f.p.class">Class package (2 kits)</option>
               <option value="Ready-made stations" data-i18n="f.p.ready">Ready-made stations</option>
               <option value="Home station" data-i18n="f.p.home">Home station</option>
               <option value="Not sure yet" data-i18n="f.p.unsure">Not sure yet</option>
             </select>
           </div>
+
+          <!-- Quantity -->
           <div class="field">
             <label for="po-qty" data-i18n="f.qty">How many packages or stations?</label>
-            <input id="po-qty" name="quantity" type="number" min="1" max="999" step="1" value="1" inputmode="numeric" required>
+            <input
+              id="po-qty"
+              name="quantity"
+              type="number"
+              min="1"
+              max="999"
+              step="1"
+              value="1"
+              inputmode="numeric"
+              required
+            >
           </div>
+
+          <!-- Country -->
           <div class="field">
             <label for="po-country" data-i18n="f.country">Country</label>
             <select id="po-country" name="country">
@@ -523,6 +661,8 @@ legend{padding:0;margin-bottom:6px}
               <option value="Other country" data-i18n="f.c.other">Other country</option>
             </select>
           </div>
+
+          <!-- Start date -->
           <div class="field">
             <label for="po-start" data-i18n="f.start">When would you like to start?</label>
             <select id="po-start" name="start">
@@ -532,18 +672,77 @@ legend{padding:0;margin-bottom:6px}
               <option value="Not sure yet" data-i18n="f.p.unsure">Not sure yet</option>
             </select>
           </div>
+
+          <!-- Message -->
           <div class="field span-2">
-            <label for="po-msg"><span data-i18n="f.msg">Message</span> <span class="opt" data-i18n="f.opt">(optional)</span></label>
-            <textarea id="po-msg" name="message" rows="4" placeholder="For example: where the station would go, or questions about the package" data-i18n-ph="f.msg.ph"></textarea>
+            <label for="po-msg">
+              <span data-i18n="f.msg">Message</span>
+              <span class="opt" data-i18n="f.opt">(optional)</span>
+            </label>
+            <textarea
+              id="po-msg"
+              name="message"
+              rows="4"
+              placeholder="For example: where the station would go, or questions about the package"
+              data-i18n-ph="f.msg.ph"
+            ></textarea>
           </div>
-          <label class="check span-2"><input id="po-consent" name="consent" type="checkbox" value="yes" required><span data-i18n-html="f.consent">I agree that FEONA Oy stores these details to handle my pre-order and contact me about it (<a href="#privacy">privacy</a>).</span></label>
-          <label class="check span-2"><input id="po-news" name="newsletter" type="checkbox" value="yes"><span data-i18n="f.news">Also send me BongaaBirds news, about once a month</span></label>
-          <div class="hp" aria-hidden="true"><label for="po-hp" data-i18n="f.hp">Leave this field empty</label><input id="po-hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-          <div class="form-actions span-2"><button class="btn btn-primary" type="submit" data-i18n="f.submit">Send pre-order</button></div>
+
+          <!-- Privacy consent -->
+          <label class="check span-2">
+            <input
+              id="po-consent"
+              name="consent"
+              type="checkbox"
+              value="yes"
+              required
+            >
+            <span data-i18n-html="f.consent">
+              I agree that FEONA Oy stores these details to handle my pre-order and contact me about it (<a href="#privacy">privacy</a>).
+            </span>
+          </label>
+
+          <!-- Newsletter -->
+          <label class="check span-2">
+            <input
+              id="po-news"
+              name="newsletter"
+              type="checkbox"
+              value="yes"
+            >
+            <span data-i18n="f.news">
+              Also send me BongaaBirds news, about once a month
+            </span>
+          </label>
+
+          <!-- Honeypot spam protection -->
+          <div class="hp" aria-hidden="true">
+            <label for="po-hp" data-i18n="f.hp">Leave this field empty</label>
+            <input
+              id="po-hp"
+              type="text"
+              name="_gotcha"
+              tabindex="-1"
+              autocomplete="off"
+            >
+          </div>
+
+          <!-- Submit button -->
+          <div class="form-actions span-2">
+            <button
+              class="btn btn-primary"
+              type="submit"
+              data-i18n="f.submit"
+            >Send pre-order</button>
+          </div>
+
+          <!-- Form status -->
           <p class="form-status span-2" role="status" hidden></p>
+
         </div>
       </form>
     </div>
+
   </div>
 </section>
 
@@ -552,10 +751,10 @@ legend{padding:0;margin-bottom:6px}
     <div class="news-head">
       <div class="section-head">
         <p class="kicker" data-i18n="news.kicker">Bird news</p>
-        <h2 data-i18n="news.title">What's happening in Bird's world</h2>
+        <h2 data-i18n="news.title">What's happening in Finland and Europe</h2>
       </div>
       <div class="news-intro">
-        <p data-i18n="news.lead">We collect bird news from Finnish and European sources. The summaries are our own; follow the link to read the original.</p>
+        <p data-i18n="news.lead">We collect bird news from Finnish and European sources on the 1st and 15th of each month. The summaries are our own; follow the link to read the original.</p>
         <p class="news-meta" id="news-updated"></p>
       </div>
     </div>
@@ -730,6 +929,7 @@ legend{padding:0;margin-bottom:6px}
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
+        <img class="footer-bb" src="images/bongaabirds-logo.jpg" width="480" height="480" loading="lazy" alt="BongaaBirds">
         <img class="footer-logo" src="images/feona-logo.png" width="452" height="140" loading="lazy" alt="FEONA">
         <p data-i18n="ft.tag">Bird listening stations built by pupils. BongaaBirds is developed by FEONA Oy, Finland.</p>
         <p class="footer-quip" data-i18n="ft.bongaa">Bongaa is Finnish birding slang for ‘spot it!’ Here you spot birds by ear.</p>
@@ -764,9 +964,9 @@ legend{padding:0;margin-bottom:6px}
   "use strict";
 
   /* ===== Settings: fill these in before the site goes live ===== */
-  const FORMSPREE_ENDPOINT = "https://formspree.io/f/mnpjboqn"; 
-  const CONTACT_EMAIL = "info@feona.eu";  
-  const BUSINESS_ID = "3650654-8";
+  const FORMSPREE_ENDPOINT = "https://formspree.io/f/xeajgzbr"; // formspree.io → your form → Integration
+  const CONTACT_EMAIL = "";   // shown in the footer, e.g. "info@example.fi"
+  const BUSINESS_ID = "";     // Y-tunnus, e.g. "1234567-8"
   const NEWS_URL = "news.json";
   const NEWS_PAGE = 6;        // news items shown before "Show older news"
   /* ============================================================= */
@@ -793,13 +993,21 @@ legend{padding:0;margin-bottom:6px}
       "hero.lead": "Oppilaat rakentavat pienen kuunteluaseman, sijoittavat sen ulos ja seuraavat koulunsa lintuja avoimella kartalla. Tekoäly tunnistaa linnut jo asemalla ja suodattaa ihmisten puheen pois.",
       "cta.preorder": "Tilaa asema ennakkoon",
       "cta.join": "Liity yhteisöön",
-      "hero.note": "Ennakkotilaus on maksuton eikä sido mihinkään. Ensimmäiset pilotit keväällä 2027.",
+      "hero.note": "Ennakkotilaus on maksuton eikä sido mihinkään. Pilotit koulutuskeskusten kanssa ovat käynnissä syksystä 2026 alkaen. Pilotti Helsingin kouluissa on hyväksytty ja alkaa keväällä 2027.",
+      "hero.badge": "inkubaattori, kohortti 5",
+      "hero.badge.alt": "Helsinki Education Hub",
+      "hero.testbed": "EdTech-pilotti hyväksytty",
+      "hero.partners": "Yhteistyössä",
+      "nav.start": "Aloita",
       "hero.alt": "BongaaBirds-kuunteluasema puisessa linnunpönttökotelossa koulun seinällä",
       "det.label": "Esimerkkihavainto",
       "det.species": "Talitiainen",
-      "det.aria": "Talitiaisen kaksisävelisen laulun sonogrammi, taajuudet 2–8 kHz",
+      "det.aria": "Talitiaisen äänen aaltomuoto",
       "det.t": "1,2 s",
       "det.meta": "klo 6.42 · varmuus 94 %",
+      "det.play": "Kuuntele",
+      "det.stop": "Pysäytä",
+      "det.synth": "Syntetisoitu esimerkki laulusta",
       "how.kicker": "Näin se toimii",
       "how.title": "Koulun seinältä avoimelle lintukartalle",
       "step1.title": "Kuuntele",
@@ -856,7 +1064,7 @@ legend{padding:0;margin-bottom:6px}
       "ord.next": "Mitä seuraavaksi tapahtuu",
       "ord.n1": "Vahvistamme ennakkotilauksesi sähköpostitse.",
       "ord.n2": "Sovimme hinnasta ja aikataulusta kanssasi ennen kuin mitään laskutetaan.",
-      "ord.n3": "Ensimmäiset pilotit alkavat keväällä 2027, ja toimitukset seuraavat niiden jälkeen.",
+      "ord.n3": "Pilotit jatkuvat keväällä 2027, ja toimitukset seuraavat niiden jälkeen.",
       "f.name": "Nimi",
       "f.email": "Sähköposti",
       "f.opt": "(valinnainen)",
@@ -942,13 +1150,21 @@ legend{padding:0;margin-bottom:6px}
       "hero.lead": "Eleverna bygger en liten lyssningsstation, placerar den utomhus och följer fåglarna runt skolan på en öppen karta. AI:n känner igen fåglarna redan i stationen och filtrerar bort mänskligt tal.",
       "cta.preorder": "Förhandsbeställ en station",
       "cta.join": "Gå med i gemenskapen",
-      "hero.note": "Förhandsbeställningen är kostnadsfri och inte bindande. De första piloterna startar våren 2027.",
+      "hero.note": "Förhandsbeställningen är kostnadsfri och inte bindande. Piloter med utbildningscentra pågår sedan hösten 2026. En pilot i Helsingfors skolor är godkänd och startar våren 2027.",
+      "hero.badge": "inkubator, kohort 5",
+      "hero.badge.alt": "Helsinki Education Hub",
+      "hero.testbed": "EdTech-pilot godkänd",
+      "hero.partners": "I samarbete med",
+      "nav.start": "Kom igång",
       "hero.alt": "En BongaaBirds-lyssningsstation i ett fågelholkshölje av trä på en skolvägg",
       "det.label": "Exempel på observation",
       "det.species": "Talgoxe",
-      "det.aria": "Sonogram av talgoxens tvåtoniga sång, frekvenser 2–8 kHz",
+      "det.aria": "Vågform av talgoxens läte",
       "det.t": "1,2 s",
       "det.meta": "kl. 06.42 · säkerhet 94 %",
+      "det.play": "Lyssna",
+      "det.stop": "Stoppa",
+      "det.synth": "Syntetiserat exempel på sången",
       "how.kicker": "Så fungerar det",
       "how.title": "Från skolans vägg till en öppen fågelkarta",
       "step1.title": "Lyssna",
@@ -1005,7 +1221,7 @@ legend{padding:0;margin-bottom:6px}
       "ord.next": "Vad händer sedan",
       "ord.n1": "Vi bekräftar din förhandsbeställning per e-post.",
       "ord.n2": "Vi kommer överens med dig om pris och tidtabell innan något faktureras.",
-      "ord.n3": "De första piloterna startar våren 2027, och leveranserna följer därefter.",
+      "ord.n3": "Piloterna fortsätter våren 2027, och leveranserna följer därefter.",
       "f.name": "Namn",
       "f.email": "E-post",
       "f.opt": "(valfritt)",
@@ -1128,12 +1344,13 @@ legend{padding:0;margin-bottom:6px}
   };
 
   // Remember the English markup so the page can switch back to it.
-  const EN = { text: {}, html: {}, ph: {}, alt: {}, aria: {} };
+  const EN = { text: {}, html: {}, ph: {}, alt: {}, aria: {}, title: {} };
   $$("[data-i18n]").forEach(el => { EN.text[el.dataset.i18n] = el.textContent; });
   $$("[data-i18n-html]").forEach(el => { EN.html[el.dataset.i18nHtml] = el.innerHTML; });
   $$("[data-i18n-ph]").forEach(el => { EN.ph[el.dataset.i18nPh] = el.getAttribute("placeholder") || ""; });
   $$("[data-i18n-alt]").forEach(el => { EN.alt[el.dataset.i18nAlt] = el.getAttribute("alt") || ""; });
   $$("[data-i18n-aria]").forEach(el => { EN.aria[el.dataset.i18nAria] = el.getAttribute("aria-label") || ""; });
+  $$("[data-i18n-title]").forEach(el => { EN.title[el.dataset.i18nTitle] = el.getAttribute("title") || ""; });
 
   let lang = "en";
   const pick = (key, kind) => (lang !== "en" && T[lang] && Object.prototype.hasOwnProperty.call(T[lang], key)) ? T[lang][key] : EN[kind][key];
@@ -1146,6 +1363,7 @@ legend{padding:0;margin-bottom:6px}
     $$("[data-i18n-ph]").forEach(el => { const v = pick(el.dataset.i18nPh, "ph"); if (v != null) el.setAttribute("placeholder", v); });
     $$("[data-i18n-alt]").forEach(el => { const v = pick(el.dataset.i18nAlt, "alt"); if (v != null) el.setAttribute("alt", v); });
     $$("[data-i18n-aria]").forEach(el => { const v = pick(el.dataset.i18nAria, "aria"); if (v != null) el.setAttribute("aria-label", v); });
+    $$("[data-i18n-title]").forEach(el => { const v = pick(el.dataset.i18nTitle, "title"); if (v != null) el.setAttribute("title", v); });
     $$("[data-lang]").forEach(el => { el.hidden = el.dataset.lang !== lang; });
     $$("[data-set-lang]").forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.setLang === lang)));
     $$(".form-status").forEach(s => { if (!s.hidden && s.dataset.key) s.textContent = msg(s.dataset.key); });
@@ -1336,6 +1554,67 @@ legend{padding:0;margin-bottom:6px}
     $("#ft-contact").hidden = !(CONTACT_EMAIL || BUSINESS_ID);
     $("#ft-year").textContent = String(new Date().getFullYear());
   }
+
+
+  /* ---------- example song: synthesised great tit "tee-cher", waveform bars light up as it plays ---------- */
+  (function songPlayer() {
+    const card = $(".detect"), btn = $(".play-btn"), bars = $$(".wave-bar");
+    if (!card || !btn || !bars.length) return;
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { btn.hidden = true; return; }
+    const PHRASE = 1.2, LOOPS = 2;              // the sonogram shows 1.2 s; play it twice
+    // three "tee-cher" motifs: a high note sliding 7.1->6.6 kHz, then a low note 4.7->4.1 kHz
+    const NOTES = [];
+    for (let m = 0; m < 3; m++) {
+      const t = m * 0.3667;
+      NOTES.push([t + 0.100, 0.055, 7100, 6600, 0.10], [t + 0.200, 0.100, 4700, 4100, 0.13]);
+    }
+    let ctx = null, start = 0, raf = 0, timer = 0;
+
+    function ui(on) {
+      btn.setAttribute("aria-pressed", String(on));
+      $(".ico-play", btn).toggleAttribute("hidden", on); $(".ico-stop", btn).toggleAttribute("hidden", !on);
+      $(".lbl-play", btn).hidden = on; $(".lbl-stop", btn).hidden = !on;
+      card.classList.toggle("playing", on);
+      if (!on) bars.forEach(b => b.classList.remove("on"));
+    }
+    function stop() {
+      cancelAnimationFrame(raf); clearTimeout(timer);
+      if (ctx) { ctx.close().catch(() => {}); ctx = null; }
+      ui(false);
+    }
+    function tick() {
+      if (!ctx) return;
+      const t = (ctx.currentTime - start) % PHRASE;
+      const n = Math.floor(Math.max(0, t) / PHRASE * bars.length);
+      bars.forEach((b, i) => b.classList.toggle("on", i < n));
+      raf = requestAnimationFrame(tick);
+    }
+    function play() {
+      try { ctx = new AC(); } catch (e) { return; }
+      start = ctx.currentTime + 0.05;
+      const out = ctx.createGain(); out.gain.value = 0.9; out.connect(ctx.destination);
+      for (let l = 0; l < LOOPS; l++) {
+        NOTES.forEach(([t, d, f0, f1, g]) => {
+          const at = start + l * PHRASE + t;
+          const o = ctx.createOscillator(), v = ctx.createGain();
+          o.type = "sine";
+          o.frequency.setValueAtTime(f0, at);
+          o.frequency.exponentialRampToValueAtTime(f1, at + d);
+          v.gain.setValueAtTime(0.0001, at);
+          v.gain.linearRampToValueAtTime(g, at + 0.012);
+          v.gain.setValueAtTime(g, at + d - 0.015);
+          v.gain.exponentialRampToValueAtTime(0.0001, at + d);
+          o.connect(v).connect(out);
+          o.start(at); o.stop(at + d + 0.02);
+        });
+      }
+      ui(true); tick();
+      timer = setTimeout(stop, (LOOPS * PHRASE + 0.15) * 1000);
+    }
+    btn.addEventListener("click", () => { if (ctx) stop(); else play(); });
+    document.addEventListener("visibilitychange", () => { if (document.hidden && ctx) stop(); });
+  })();
 
   renderFooter();
   setLang(initialLang(), false);
