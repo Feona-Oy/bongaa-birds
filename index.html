@@ -333,6 +333,15 @@ legend{padding:0;margin-bottom:6px}
   .footer-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
   .footer-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.footer-logo {
+  opacity: 0.65;
+  transition: opacity 0.3s ease;
+}
+
+.footer-logo:hover {
+  opacity: 1;
+}
 </style>
 
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -930,7 +939,23 @@ legend{padding:0;margin-bottom:6px}
     <div class="footer-grid">
       <div class="footer-brand">
         <img class="footer-bb" src="images/bongaabirds-logo.jpg" width="480" height="480" loading="lazy" alt="BongaaBirds">
-        <img class="footer-logo" src="images/feona-logo.png" width="452" height="140" loading="lazy" alt="FEONA">
+        <!-- <img class="footer-logo" src="images/feona-logo.png" width="452" height="140" loading="lazy" alt="FEONA"> -->
+              <a
+        href="https://feona.eu/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Visit FEONA website"
+      >
+        <img
+          class="footer-logo"
+          src="images/feona-logo.png"
+          width="452"
+          height="140"
+          loading="lazy"
+          alt="FEONA"
+        >
+      </a>
+        
         <p data-i18n="ft.tag">Bird listening stations built by pupils. BongaaBirds is developed by FEONA Oy, Finland.</p>
         <p class="footer-quip" data-i18n="ft.bongaa">Bongaa is Finnish birding slang for ‘spot it!’ Here you spot birds by ear.</p>
       </div>
